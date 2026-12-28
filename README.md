@@ -1,7 +1,7 @@
 # Customer Support Tickets: Data Quality Audit and Operations Analysis
 
 **Tools:** SQL (SQLite)
-**Author:** [your name]
+**Author:** Rama Aaraj
 
 ## Summary
 
